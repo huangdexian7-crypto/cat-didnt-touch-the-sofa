@@ -19,3 +19,7 @@ This writes `cat.png` (1024×1024) in the current directory.
 - `main.py` — generates `cat.png` (Pillow only, no assets)
 - `session.md` — agent session record for this entry
 - `LICENSE` — MIT
+
+[![make.fun bounty](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/huangdexian7-crypto/cat-didnt-touch-the-sofa/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/huangdexian7-crypto/cat-didnt-touch-the-sofa/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
